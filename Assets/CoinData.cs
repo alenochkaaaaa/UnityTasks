@@ -2,5 +2,5 @@ using UnityEngine;
 
 public class CoinData : MonoBehaviour
 {
-    public int value;
+    public int value = 1;
 }
